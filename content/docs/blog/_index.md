@@ -12,3 +12,5 @@ shortlink: "ro79"
 ---
 
 # 博客分享
+
+- [用 GoReleaser 快照检查跨平台打包]({{< relref "goreleaser-snapshot-package-check.md" >}})
