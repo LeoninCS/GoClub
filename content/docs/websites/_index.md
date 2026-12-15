@@ -63,6 +63,9 @@ groups:
       - name: Zero2Agent
         url: https://onefly.top/zero2Agent/
         description: 从最小智能体循环开始手写框架，再拆解 OpenClaw 和 Claude Code 的实现。
+      - name: 用 MCPX 在 Windows 上验证网页 AI 的文件权限
+        url: https://anagnoraxis.com/builds/mcpx-web-local-windows/
+        description: 在独立测试目录中连接 ChatGPT 或 Claude，练习限制读写范围、处理版本冲突和回读验证。
   - title: 系统架构与基础设施
     sites:
       - name: QEMU / KVM 学习笔记
