@@ -16,7 +16,6 @@ shortlink: "wcv8"
 ## 目录
 
 - [字节跳动 · 好吧](#bytedance-haoba)
-- [字节跳动 · 大前端练习生](#bytedance-daqianduan)
 - [腾讯 · spark](#tencent-spark)
 - [百度 · z](#baidu-z)
 - [科大讯飞 · 无名](#iflytek-wuming)
@@ -36,15 +35,6 @@ shortlink: "wcv8"
 - 投递入口：<https://job.toutiao.com/s/wKFLOlKEpfA>
 
 ![字节跳动内推海报（推荐人：好吧）](/pictures/referral/bytedance-haoba.jpg)
-
-## 字节跳动 · 大前端练习生 {#bytedance-daqianduan}
-
-- 推荐人：大前端练习生
-- 联系方式：`jiangxu05` at `outlook.com`
-- 内推码：`6N3WWJT`
-- 投递入口：<https://job.toutiao.com/s/B5-pLYeWgYI>
-
-![字节跳动内推海报（推荐人：大前端练习生）](/pictures/referral/bytedance-daqianduan.jpg)
 
 ## 腾讯 · spark {#tencent-spark}
 
